@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+.firstSection {
+  @apply border shadow-black shadow-md m-2 p-2 rounded md:mt-5 lg:mt-7 lg:m-25 lg:mb-2 xl:mt-10 xl:mb-2 xl:m-25;
+}
+.firstArticle {
+  @apply p-4 bg-gradient-to-r from-slate-600 to-slate-400 rounded m-2 p-2 md:m-5;
+}
+.name {
+  @apply text-sm text-center font-serif font-bold text-gray-700 pt-4 md:text-xl md:text-blue-300 lg:text-2xl lg:text-green-200 xl:text-3xl xl:text-yellow-100;
+}
+.course {
+  @apply text-center font-mono pb-4 tracking-wide md:text-xl md:text-blue-300 lg:text-2xl xl:text-3xl;
+}
+.educContainer {
+  @apply pb-4 bg-gradient-to-r from-slate-600 to-slate-400 rounded m-2 p-2 md:m-5;
+}
+.firstP {
+  @apply text-center md:text-xl lg:text-xl xl:text-xl;
+}
+.schools {
+  @apply underline decoration-pink-500 decoration-2 underline-offset-4 md:underline-offset-5 lg:decoration-blue-500 lg:underline-offset-5 xl:underline-offset-5;
+}
+.place {
+  @apply text-center p-4 border rounded shadow-black shadow-md sm:p-5 md:text-xl md:mr-5 md:ml-5 lg:text-2xl lg:mr-25 lg:ml-25 lg:mt-5;
+}
+.container {
+  @apply rounded p-1.5 text-center m-2 md:text-xl md:p-3 lg:text-2xl lg:p-4 shadow-black shadow-xl;
+}
